@@ -1,0 +1,155 @@
+.a{
+  display: flex;
+  gap: 7px;
+  justify-content: right;
+}
+#a{
+  color: blueviolet;
+}
+#b{
+ background-color: blueviolet;
+ color: white;
+}
+.b{
+  display: flex;
+  gap: 50px;
+  position: absolute;
+  left: 50px;
+}
+.c{
+  color: blueviolet;
+}
+.d{
+  display: flex;
+  gap: 7px;
+  position: absolute;
+  left: 50px;
+}
+#j{
+  background-color: yellow;
+  height: 400px;
+}
+#z{
+  background-color: cyan;
+  height: 400px;
+  width: 1000px;
+  
+}
+#u{
+  background-color: rgb(235, 222, 227);
+  height: 400px;
+}
+.l{
+  display: flex ;
+  gap:7px;
+}
+.g{
+  display: flex;
+  gap: 50px;
+}
+#v{
+  background-color: blue;
+  color: white;
+}
+.u{
+  color: red;
+
+}
+#qq{
+  color: blueviolet;
+}
+#x{
+  background-color: blue;
+  color: white;
+}
+.ww{
+  height: 150px;
+  width: 150px;
+  position: absolute;
+  top: 50px;
+  left: 500px;
+}
+.o{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+.oo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+
+}
+.ooo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  
+}
+.iis{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  
+}
+.si{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  
+}
+.is{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  
+}
+.cc{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  
+}
+.hh{
+  height: 60px;
+  position: absolute;
+  top: 65px;
+}
+.hhh{
+   height: 60px;
+  position: absolute;
+  top: 65px;
+  left: 180px;
+}
+.tk{
+   height: 60px;
+  position: absolute;
+  top: 65px;
+  left: 340px;
+
+}
+.td{
+  height: 60px;
+  position: absolute;
+  top: 65px;
+  left: 530px;
+
+}
+#is{
+  height: 100px;
+  width: 250px;
+  position: absolute;
+  left: 400px;
+  bottom: 200px;
+}
+#sd{
+  height: 20px;
+  width: 20px;
+}
